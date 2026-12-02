@@ -1,11 +1,11 @@
 {
-    "apkUrl": "https://pub-ccf07a4cec4041d598b0d5980e785a3d.r2.dev/carddb-native-4.0-native-534.apk",
-    "changelog": "534 版：修三处——首页列数选了没变化；设置页分段钮无选中态；堆叠卡面模糊（新增 1024px 大图档）。数据与更新源迁至 Cloudflare（Pages＋R2），不再走 GitHub。",
-    "date": "2026-11-23",
-    "md5": "119ffa8547f1f006e6e71206ddcb647e",
-    "releaseNotes": "534：列数、分段钮选中态、堆叠卡面清晰度三处修复；更新源迁至 Cloudflare。",
-    "sha256": "f2cd03b84fac073ec91c899485d27d9c04f6ab97793810d0e0ec50c1dd3c294c",
-    "size": 26708009,
-    "versionCode": 534,
-    "versionName": "4.0-native"
+    "apkUrl": "https://github.com/dimlogue/cardbox-data/releases/download/v4.0-538/carddb-native-538.apk",
+    "changelog": "538 版：B 换皮 Fathom Veil（深色档深蓝玻璃），浅色/墨曜与 537 一致；详情 chips 间距修复。",
+    "date": "2026-12-02",
+    "md5": "4fadc68ac3ba53aaafec8ff4043315d0",
+    "releaseNotes": "538：B 换皮（深色档），浅色/墨曜不变。",
+    "sha256": "9d71ef47853cd1532c69bde5b76565deadf0fdb66ce56c6f2c7bd711254f7259",
+    "size": 27658931,
+    "versionCode": 538,
+    "versionName": "4.0-native-v3-fathom-debug"
 }
